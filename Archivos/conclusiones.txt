@@ -1,0 +1,12 @@
+CONCLUSIONES:
+=============
+
+1. El ejercicio permitió aplicar buenas prácticas con el fin de garantizar calidad y eficiencia en la automatización de testing, cubriendo los requisitos necesarios para una prueba e2e sobre el flujo de compra de la aplicación SauceDemo (login, selección de productos, checkout y confirmación de orden).
+
+2. Se configuró el navegador Chrome deshabilitando el gestor de contraseñas para evitar alertas emergentes durante las pruebas, mediante un ChromeDriverProvider personalizado que implementa DriverSource y gestiona la descarga automática del driver vía WebDriverManager.
+
+3. La estructura modular del proyecto, organizada en capas (driver, task, ui, stepdefinitions), facilita su mantenimiento y escalabilidad para pruebas más complejas o integraciones continuas.
+
+4. Se aprovecharon los reportes de Serenity BDD, que son visualmente claros e incluyen screenshots automáticos por acción, logs de ejecución y resultados por escenario, lo que permite una trazabilidad sencilla del paso a paso de cada prueba y aporta valor a los equipos de desarrollo y negocio para mejorar la calidad de entrega.
+
+5. Se diseñaron Page Objects específicos (LoginPage, ProductsPage, CarPage) para centralizar y organizar los localizadores de elementos de la interfaz, facilitando la referenciación precisa de componentes y la mantenibilidad del código de prueba.
